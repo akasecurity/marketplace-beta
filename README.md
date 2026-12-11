@@ -1,5 +1,7 @@
 # AKA Security beta marketplace
 
+> **Archived.** This marketplace is no longer maintained and its pinned build (ai-tc 0.9.18) is out of date. Install AI Traffic Control from the stable [`akasecurity/marketplace`](https://github.com/akasecurity/marketplace) instead.
+
 Pre-release builds of **ai-tc** (AI Traffic Control) for Claude Code, for people who want to try them before they ship. Nothing here reaches anyone who didn't add this marketplace: managed fleets and the stable [`akasecurity/marketplace`](https://github.com/akasecurity/marketplace) are unaffected.
 
 ## What's in it now
